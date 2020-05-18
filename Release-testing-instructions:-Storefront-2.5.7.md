@@ -26,7 +26,7 @@ Refer to [documentation for more detailed information about setting up Storefron
 In 2.5.7 the comment UI in blog posts is improved:
 
 - Icons are shown on the edit and reply buttons.
-- Comments by the author show a `document` icon.
+- Comments by the post author show a `document` icon.
 
 To test:
 

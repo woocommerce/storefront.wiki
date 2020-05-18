@@ -12,10 +12,11 @@ Download Storefront 2.5.7 from [GitHub here](https://github.com/woocommerce/stor
 
 Install and activate the Storefront theme on your test site. 
 
-Refer to [documentation for more detailed information about setting up Storefront](https://docs.woocommerce.com/document/installation-configuration/).
+- In `Appearance > Themes`, Storefront 2.5.7 should be installed and selected as the active theme.
+- In `Plugins`, WooCommerce (4.2 RC or 4.1) should be installed and activated.
 
+Refer to [documentation for more detailed information about setting up Storefront](https://docs.woocommerce.com/document/installation-configuration/). Complete the `Installation` and `Storefront and WooCommerce` sections. 
 ***
-
 
 ### Edit, reply and author icons are now displayed in comment list
 
@@ -26,6 +27,6 @@ In 2.5.7 the comment UI in blog posts is improved:
 
 To test:
 
-1. Add a new blog post. Or if your test site already has some posts use an existing post.
+1. Add a new blog post (`Posts > Add New`). Or if your test site already has some posts, you can test with an existing post.
 2. View the post on the front end and scroll down to comments. Scroll down to `Leave a reply` and leave a comment.  Confirm that comments from the post author show a document icon.
 3. View a post with comments on the front end. All comments should have `Reply` and `Edit` buttons, with appropriate icons (reply, pencil).

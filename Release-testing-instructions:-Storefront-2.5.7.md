@@ -8,7 +8,7 @@ Changelog:
 
 To test 2.5.7, you will need a site running the latest WooCommerce core.
 
-Download Storefront 2.5.7 from [GitHub here (tbc)](https://github.com/woocommerce/storefront/releases).
+Download Storefront 2.5.7 from [GitHub here](https://github.com/woocommerce/storefront/releases) (when available). 
 
 Install and activate the Storefront theme on your test site. 
 

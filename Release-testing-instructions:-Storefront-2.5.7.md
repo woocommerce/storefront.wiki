@@ -21,8 +21,8 @@ Refer to [documentation for more detailed information about setting up store](ht
 
 In 2.5.7 the comment UI in blog posts is improved:
 
-- icons are shown on the edit and reply buttons
-- comments by the author show a `document` icon
+- Icons are shown on the edit and reply buttons.
+- Comments by the author show a `document` icon.
 
 To test:
 

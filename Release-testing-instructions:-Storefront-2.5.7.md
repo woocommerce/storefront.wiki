@@ -2,7 +2,9 @@ Storefront 2.5.7 is a small release with bug fixes and compatibility improvement
 
 Changelog:
 
-- Fix – Edit, reply and author icons are now displayed in comment list. #1319
+- Fix - Edit, reply and author icons are now displayed in comment list. #1319
+- Fix - Updated font-weight of the All Products block so it matches the other product grid blocks. #1344
+- Dev - Include FontAwesome brands icon set. #1345
 
 ### Setting up Storefront
 
@@ -16,6 +18,7 @@ Install and activate the Storefront theme on your test site.
 - In `Plugins`, WooCommerce (4.2 RC or 4.1) should be installed and activated.
 
 Refer to [documentation for more detailed information about setting up Storefront](https://docs.woocommerce.com/document/installation-configuration/). Complete the `Installation` and `Storefront and WooCommerce` sections. 
+
 ***
 
 ### Edit, reply and author icons are now displayed in comment list

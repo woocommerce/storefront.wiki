@@ -2,7 +2,7 @@ Storefront 2.5.7 is a small release with bug fixes and compatibility improvement
 
 Changelog:
 
-- Fix – Edit, reply and author icons are now displayed in comment list form. #1319
+- Fix – Edit, reply and author icons are now displayed in comment list. #1319
 
 ### Setting up Storefront
 
@@ -17,7 +17,7 @@ Refer to [documentation for more detailed information about setting up store](ht
 ***
 
 
-### Edit, reply and author icons are now displayed in comment list form
+### Edit, reply and author icons are now displayed in comment list
 
 In 2.5.7 the comment UI in blog posts is improved:
 

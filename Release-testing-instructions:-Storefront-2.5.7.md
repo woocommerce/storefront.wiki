@@ -4,6 +4,16 @@ Changelog:
 
 - Fix – Edit, reply and author icons are now displayed in comment list form. #1319
 
+### Setting up Storefront
+
+To test 2.5.7, you will need a site running the latest WooCommerce core.
+
+Download Storefront 2.5.7 from [GitHub here (tbc)](https://github.com/woocommerce/storefront/releases).
+
+Install and activate the Storefront theme on your test site. 
+
+Refer to [documentation for more detailed information about setting up store](https://docs.woocommerce.com/document/installation-configuration/).
+
 ***
 
 

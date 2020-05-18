@@ -1,1 +1,22 @@
-(coming soon!)
+Storefront 2.5.7 is a small release with bug fixes and compatibility improvements.
+
+Changelog:
+
+- Fix – Edit, reply and author icons are now displayed in comment list form. #1319
+
+***
+
+
+### Edit, reply and author icons are now displayed in comment list form
+
+In 2.5.7 the comment UI in blog posts is improved:
+
+- icons are shown on the edit and reply buttons
+- comments by the author show a `document` icon
+
+To test:
+
+1. Add a new blog post. Or if your test site already has some posts use an existing post.
+2. View the post on the front end and scroll down to comments. Scroll down to `Leave a reply` and leave a comment.
+  - Comments from the post author should show a document icon.
+3. View a post with comments on the front end. All comments should have `Reply` and `Edit` buttons, with appropriate icons (reply, pencil).

@@ -12,7 +12,7 @@ Download Storefront 2.5.7 from [GitHub here](https://github.com/woocommerce/stor
 
 Install and activate the Storefront theme on your test site. 
 
-Refer to [documentation for more detailed information about setting up store](https://docs.woocommerce.com/document/installation-configuration/).
+Refer to [documentation for more detailed information about setting up Storefront](https://docs.woocommerce.com/document/installation-configuration/).
 
 ***
 

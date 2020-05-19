@@ -2,9 +2,9 @@ Storefront 2.5.7 is a small release with bug fixes and compatibility improvement
 
 Changelog:
 
-- Fix - Edit, reply and author icons are now displayed in comment list. #1319
-- Fix - Updated font-weight of the All Products block so it matches the other product grid blocks. #1344
-- Dev - Include FontAwesome brands icon set. #1345
+- Fix - Edit, reply and author icons are now displayed in comment list. [#1319](https://github.com/woocommerce/storefront/issues/1319)
+- Fix - Updated font-weight of the All Products block so it matches the other product grid blocks. [#1344](https://github.com/woocommerce/storefront/issues/1344)
+- Dev - Include FontAwesome brands icon set. [#1345](https://github.com/woocommerce/storefront/issues/1345)
 
 ### Setting up Storefront
 

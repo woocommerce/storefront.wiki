@@ -10,9 +10,12 @@ Changelog:
 
 To test 2.5.7, you will need a site running the latest WooCommerce core.
 
-Download [Storefront 2.5.7 RC 1 from GitHub here](https://github.com/woocommerce/storefront/releases/download/version%2F2.5.7-rc.1/storefront.zip). 
-
 Install and activate the Storefront theme on your test site. 
+
+1. Download [Storefront 2.5.7 RC 1 from GitHub here](https://github.com/woocommerce/storefront/releases/download/version%2F2.5.7-rc.1/storefront.zip). 
+2. In your site's admin, click `Appearance > Themes`.
+3. Click the `Add New` button.
+4. Click the `Upload Theme` button, select the Storefront zip file you just downloaded, and follow the prompts to install and activate.
 
 - In `Appearance > Themes`, Storefront 2.5.7 should be installed and selected as the active theme.
 - In `Plugins`, WooCommerce (4.2 RC or 4.1) should be installed and activated.

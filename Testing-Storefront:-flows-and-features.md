@@ -25,7 +25,7 @@ This document lists the features and flows supported in Storefront. This is not 
 - This section includes both [WooCommerce Blocks](https://docs.woocommerce.com/document/woocommerce-blocks/) and traditional [shortcodes included in WooCommerce core](https://docs.woocommerce.com/document/woocommerce-shortcodes/).
 
 ## Storefront features
-- [ ] Storefront shows an onboarding / welcome notice which guides user to set up Storefront and create a homepage.
+- [ ] Storefront shows an onboarding / welcome notice which guides user to set up Storefront and create a homepage. Ensure homepage has no errors on front end or editor.
 - [ ] Homepage template showcases product catalogue.
 - [ ] Merchant can author pages that use the full page width.
 - [ ] Merchant can enable a sticky "add to cart" header on product pages so CTA button doesn't get lost when scrolling product page.

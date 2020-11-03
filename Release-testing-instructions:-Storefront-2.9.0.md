@@ -6,6 +6,10 @@ Changelog:
 * Performance – Added CSS minification. [#1503](https://github.com/woocommerce/storefront/pull/1503)
 * Fix - Cover block text color attributes not being applied. [#1513](https://github.com/woocommerce/storefront/pull/1513)
 * Fix - Inconsistent font sizes of category and product titles in shop page. [#1501](https://github.com/woocommerce/storefront/pull/1501)
+* Dev - Update various dependencies, including major updates:
+  - `autoprefixer` v10 and `postcss` v8 [#1502](https://github.com/woocommerce/storefront/pull/1502)
+  - `grunt-contrib-jshint` v3 [#1507](https://github.com/woocommerce/storefront/pull/1507)
+  - `node-sass` v5 [#1523](https://github.com/woocommerce/storefront/pull/1523)
 
 ### Setting up Storefront
 

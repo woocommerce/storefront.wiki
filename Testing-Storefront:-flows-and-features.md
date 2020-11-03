@@ -50,9 +50,6 @@ This document lists the features and flows supported in Storefront. This is not 
 - [ ] Block editor styles respect customizer options where appropriate.
 - [ ] Users can comment on posts and reply to previous comments.
 
-### Testing tips
-- Storefront includes support for adapting the editor to full/sidebar width as appropriate (see editor.js). For example, when editing a page with the full width template selected, the editor content area should be wider than normal.
-
 ## Storefront product family
 - [ ] Storefront child themes work correctly to provide alternative store design / look and feel.
 - [ ] Storefront extensions work correctly to provide additional flexibility and features.

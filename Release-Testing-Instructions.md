@@ -4,6 +4,7 @@ This document contains all the testing instructions for new features and enhance
 
 
 - [2.5.7](https://github.com/woocommerce/storefront/wiki/Release-testing-instructions:-Storefront-2.5.7)
+- [2.9.0](https://github.com/woocommerce/storefront/wiki/Release-testing-instructions:-Storefront-2.9.0)
 
 ---
 

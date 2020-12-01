@@ -28,4 +28,4 @@ Refer to [documentation for more detailed information about setting up Storefron
 
 ***
 
-There are no testing instructions specific to this release. To test for regressions please refer to [Testing Storefront: flows and features](https://github.com/woocommerce/storefront/wiki/Testing-Storefront:-flows-and-features)
+There are no testing instructions specific to this release. To test for regressions please refer to [Testing Storefront: flows and features](https://github.com/woocommerce/storefront/wiki/Testing-Storefront:-flows-and-features).

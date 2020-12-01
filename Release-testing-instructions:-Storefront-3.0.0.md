@@ -16,7 +16,7 @@ To test 3.0.0, you will need a site running preferably the latest WooCommerce.
 
 Install and activate the Storefront theme on your test site. 
 
-1. Download [Storefront 2.3.0 RC 1 from GitHub here](https://github.com/woocommerce/storefront/releases/download/version%2F2.9.0-rc.1/storefront.zip). 
+1. Download [Storefront 3.0.0 RC 1 from GitHub here](https://github.com/woocommerce/storefront/releases/download/version%2F2.9.0-rc.1/storefront.zip). 
 2. In your site's admin, click `Appearance > Themes`.
 3. Click the `Add New` button.
 4. Click the `Upload Theme` button, select the Storefront zip file you just downloaded, and follow the prompts to install and activate.

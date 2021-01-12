@@ -2,9 +2,10 @@
 
 This document contains all the testing instructions for new features and enhancements in each new release. Bug fix instructions may not be included here - please refer to PRs for more detail about testing bug fixes.
 
-
 - [2.5.7](https://github.com/woocommerce/storefront/wiki/Release-testing-instructions:-Storefront-2.5.7)
 - [2.9.0](https://github.com/woocommerce/storefront/wiki/Release-testing-instructions:-Storefront-2.9.0)
+- [3.0.0](https://github.com/woocommerce/storefront/wiki/Release-testing-instructions:-Storefront-3.0.0)
+- [3.2.0](https://github.com/woocommerce/storefront/wiki/Release-testing-instructions:-Storefront-3.2.0)
 
 ---
 

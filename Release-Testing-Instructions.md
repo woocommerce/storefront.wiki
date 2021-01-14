@@ -6,6 +6,7 @@ This document contains all the testing instructions for new features and enhance
 - [2.9.0](https://github.com/woocommerce/storefront/wiki/Release-testing-instructions:-Storefront-2.9.0)
 - [3.0.0](https://github.com/woocommerce/storefront/wiki/Release-testing-instructions:-Storefront-3.0.0)
 - [3.2.0](https://github.com/woocommerce/storefront/wiki/Release-testing-instructions:-Storefront-3.2.0)
+- [3.3.0](https://github.com/woocommerce/storefront/wiki/Release-testing-instructions:-Storefront-3.3.0)
 
 ---
 

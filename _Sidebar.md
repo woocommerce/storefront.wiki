@@ -7,6 +7,7 @@
     - [3.2.0](https://github.com/woocommerce/storefront/wiki/Release-testing-instructions:-Storefront-3.2.0)
     - [3.3.0](https://github.com/woocommerce/storefront/wiki/Release-testing-instructions:-Storefront-3.3.0)
     - [3.4.0](https://github.com/woocommerce/storefront/wiki/Release-testing-instructions:-Storefront-3.4.0)
+    - [3.5.0](https://github.com/woocommerce/storefront/wiki/Release-testing-instructions:-Storefront-3.5.0)
 
 **General Testing**
 

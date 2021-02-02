@@ -28,7 +28,7 @@ This document lists the features and flows supported in Storefront. This is not 
 - [ ] Storefront shows an onboarding / welcome notice which guides user to set up Storefront and create a homepage. Ensure homepage has no errors on front end or editor.
 - [ ] Homepage template showcases product catalogue.
 - [ ] Merchant can author pages that use the full page width.
-- [ ] Merchant can enable a sticky "add to cart" header on product pages so CTA button doesn't get lost when scrolling product page.
+- [ ] Merchant can enable a sticky "add to cart" header on product pages so CTA button doesn't get lost when scrolling product page. (_Customize -> WooCommerce -> Product Page_)
 - [ ] Visitor can view and zoom product images on product pages, and use swipe gestures to walk through images on mobile devices.
 - [ ] On smaller screens, a sticky footer provides easy access to important site functions (for example, shopping cart).
 

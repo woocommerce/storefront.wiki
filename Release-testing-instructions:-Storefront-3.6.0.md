@@ -15,4 +15,4 @@ Make sure there are no regressions in the sticky Add to cart bar shown in the Pr
 
 - Create a menu with nested items (dropdowns).
 - Using a mouse, you should be able to hover the top item to reveal the menu and click on an item to navigate to a page.
-- Using a touch screen device, when tapping on the top item, the first screen should open the dropdown. Tapping again on the top item should redirect to the page. Note you need to be looking at the site in desktop mode, not handheld. Use a larger device like an iPad or request desktop site in mobile Safari.
+- Using a touch screen device, when tapping on the top item, the first screen should open the dropdown. Tapping again on the top item should redirect to the page. Note you need to be looking at the site in desktop mode, not handheld. Use a larger device like an iPad or request desktop site in your mobile browser.

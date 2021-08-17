@@ -12,7 +12,7 @@
 1. Add an Image block to a new page, set it to full width;
 2. Make sure the page's template is also set to Full Width, and save/publish the changes;
 3. Open the created page on a browser with at least 1064px width. Verify that the image is full width.
-4. Switch to browser responsive mode and reduce the screen size to 1063px width or less. Verify that there are margins on both sides.
+4. Switch to browser responsive mode and reduce the screen size to 1063px width or less. Verify that there are no margins on both sides.
 
 ### Fix hidden disclosure arrow on `<summary>` tags ([#1727](https://github.com/woocommerce/storefront/pull/1727))
 1. Create a page with a custom HTML block containing the following markup:

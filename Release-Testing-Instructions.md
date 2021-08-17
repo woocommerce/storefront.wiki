@@ -10,6 +10,7 @@ This document contains all the testing instructions for new features and enhance
 - [3.4.0](https://github.com/woocommerce/storefront/wiki/Release-testing-instructions:-Storefront-3.4.0)
 - [3.5.0](https://github.com/woocommerce/storefront/wiki/Release-testing-instructions:-Storefront-3.5.0)
 - [3.6.0](https://github.com/woocommerce/storefront/wiki/Release-testing-instructions:-Storefront-3.6.0)
+- [3.7.0](https://github.com/woocommerce/storefront/wiki/Release-testing-instructions:-Storefront-3.7.0)
 
 ---
 

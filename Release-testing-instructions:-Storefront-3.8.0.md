@@ -33,7 +33,7 @@
 2. Check if the url contains a duplicate slash
 3. Check if all icons are displayed properly 
 
-Prevent search widget styles leaking into the Search block when added to a widget area ([#1755](https://github.com/woocommerce/storefront/pull/1755))
+### Prevent search widget styles leaking into the Search block when added to a widget area ([#1755](https://github.com/woocommerce/storefront/pull/1755))
 1. With WordPress 5.8, go to Appearance > Widgets.
 2. Add the Search block into the sidebar.
 3. Go to the frontend, and verify there isn't a magnifier icon which overlaps the label:

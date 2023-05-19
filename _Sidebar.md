@@ -13,7 +13,7 @@
     - [3.9.0](https://github.com/woocommerce/storefront/wiki/Release-testing-instructions:-Storefront-3.9.0)
     - [4.1.3](https://github.com/woocommerce/storefront/wiki/Release-testing-instructions:-Storefront-4.1.3)
     - [4.2.0](https://github.com/woocommerce/storefront/wiki/Release-testing-instructions:-Storefront-4.2.0)
-    - [4.2.1](https://github.com/woocommerce/storefront/wiki/Release-testing-instructions:-Storefront-4.2.1)
+    - [4.3.0](https://github.com/woocommerce/storefront/wiki/Release-testing-instructions:-Storefront-4.3.0)
 
 **General Testing**
 
